@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+dashboard_dev/
+dashboard_archive/
+player_thumbnails/
+ras_images/
+# Virtual environments
+.venv
